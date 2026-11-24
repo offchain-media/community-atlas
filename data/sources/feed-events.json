@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-07T11:59:05.075Z",
+ "fetchedAt": "2026-11-24T00:03:34.956Z",
  "feeds": [
   "https://lithuaniabtc.com/data/events.json",
   "https://bitcoinbaltics.com/data/events.json",
@@ -9,36 +9,37 @@
  "failures": [],
  "events": [
   {
-   "id": "feed:lithuaniabtc.com:planned-meetup",
+   "id": "feed:lithuaniabtc.com:cypher-xmas-vilnius-2026-12-06",
    "source": "feed:lithuaniabtc.com",
    "sourceName": "Lithuania BTC",
    "type": "meetup",
-   "status": "planned",
-   "title": "Next Bitcoin meetup",
+   "status": "confirmed",
+   "title": "Cypher_Xmas + CTRL + ALT + PARTY!",
    "titles": {
-    "en": "Next Bitcoin meetup",
-    "lt": "Kitas „Bitcoin“ susitikimas"
+    "en": "Cypher_Xmas + CTRL + ALT + PARTY!",
+    "lt": "Cypher_Xmas + CTRL + ALT + PARTY!"
    },
-   "start": null,
-   "end": null,
+   "start": "2026-12-06T15:00:00+02:00",
+   "end": "2026-12-06T21:00:00+02:00",
    "dateOnly": false,
    "timeZone": "Europe/Vilnius",
    "city": null,
    "country": "LT",
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "venue": null,
-   "url": "https://lithuaniabtc.com/en/",
-   "listing": "https://lithuaniabtc.com/en/",
+   "lat": 54.670862,
+   "lon": 25.2686503,
+   "precision": "venue",
+   "venue": "ZOLAK Art Residence, Vytenio g. 50D, Vilnius",
+   "url": "https://cypher-xmas-party-vilnius-06-12-26.netlify.app/",
+   "listing": "https://lithuaniabtc.com/en/events/cypher-xmas-vilnius-2026-12-06/",
    "organiser": {
     "name": "Lithuania BTC",
-    "url": "https://lithuaniabtc.com/en/"
+    "url": null
    },
    "attribution": {
     "name": "Lithuania BTC",
     "url": "https://lithuaniabtc.com/en/"
-   }
+   },
+   "image": "events/feed_lithuaniabtc_com_cypher-xmas-vilnius-2026-12-06.webp"
   },
   {
    "id": "feed:lithuaniabtc.com:planned-walk",
@@ -238,36 +239,37 @@
    "image": "events/feed_lithuaniabtc_com_2026-06-04-ekasi.webp"
   },
   {
-   "id": "feed:bitcoinbaltics.com:planned-meetup",
+   "id": "feed:bitcoinbaltics.com:cypher-xmas-vilnius-2026-12-06",
    "source": "feed:bitcoinbaltics.com",
    "sourceName": "Bitcoin Baltics",
    "type": "meetup",
-   "status": "planned",
-   "title": "Next Bitcoin meetup",
+   "status": "confirmed",
+   "title": "Cypher_Xmas + CTRL + ALT + PARTY!",
    "titles": {
-    "en": "Next Bitcoin meetup",
-    "lt": "Kitas „Bitcoin“ susitikimas"
+    "en": "Cypher_Xmas + CTRL + ALT + PARTY!",
+    "lt": "Cypher_Xmas + CTRL + ALT + PARTY!"
    },
-   "start": null,
-   "end": null,
+   "start": "2026-12-06T15:00:00+02:00",
+   "end": "2026-12-06T21:00:00+02:00",
    "dateOnly": false,
    "timeZone": "Europe/Vilnius",
    "city": null,
    "country": "LT",
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "venue": null,
-   "url": "https://bitcoinbaltics.com/",
-   "listing": "https://bitcoinbaltics.com/",
+   "lat": 54.670862,
+   "lon": 25.2686503,
+   "precision": "venue",
+   "venue": "ZOLAK Art Residence, Vytenio g. 50D, Vilnius",
+   "url": "https://cypher-xmas-party-vilnius-06-12-26.netlify.app/",
+   "listing": "https://bitcoinbaltics.com/events/cypher-xmas-vilnius-2026-12-06/",
    "organiser": {
-    "name": "Bitcoin Baltics",
-    "url": "https://bitcoinbaltics.com/"
+    "name": "Lithuania BTC",
+    "url": null
    },
    "attribution": {
     "name": "Bitcoin Baltics",
     "url": "https://bitcoinbaltics.com/"
-   }
+   },
+   "image": "events/feed_bitcoinbaltics_com_cypher-xmas-vilnius-2026-12-06.webp"
   },
   {
    "id": "feed:bitcoinbaltics.com:planned-walk",
@@ -566,36 +568,37 @@
    "image": "events/feed_bitcoinbaltics_com_btcpp-riga-privacy-2025.webp"
   },
   {
-   "id": "feed:cryptobaltics.org:planned-meetup",
+   "id": "feed:cryptobaltics.org:cypher-xmas-vilnius-2026-12-06",
    "source": "feed:cryptobaltics.org",
    "sourceName": "Crypto Baltics",
    "type": "meetup",
-   "status": "planned",
-   "title": "Next Bitcoin meetup",
+   "status": "confirmed",
+   "title": "Cypher_Xmas + CTRL + ALT + PARTY!",
    "titles": {
-    "en": "Next Bitcoin meetup",
-    "lt": "Kitas „Bitcoin“ susitikimas"
+    "en": "Cypher_Xmas + CTRL + ALT + PARTY!",
+    "lt": "Cypher_Xmas + CTRL + ALT + PARTY!"
    },
-   "start": null,
-   "end": null,
+   "start": "2026-12-06T15:00:00+02:00",
+   "end": "2026-12-06T21:00:00+02:00",
    "dateOnly": false,
    "timeZone": "Europe/Vilnius",
    "city": null,
    "country": "LT",
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "venue": null,
-   "url": "https://cryptobaltics.org/",
-   "listing": "https://cryptobaltics.org/",
+   "lat": 54.670862,
+   "lon": 25.2686503,
+   "precision": "venue",
+   "venue": "ZOLAK Art Residence, Vytenio g. 50D, Vilnius",
+   "url": "https://cypher-xmas-party-vilnius-06-12-26.netlify.app/",
+   "listing": "https://cryptobaltics.org/events/cypher-xmas-vilnius-2026-12-06/",
    "organiser": {
-    "name": "Crypto Baltics",
-    "url": "https://cryptobaltics.org/"
+    "name": "Lithuania BTC",
+    "url": null
    },
    "attribution": {
     "name": "Crypto Baltics",
     "url": "https://cryptobaltics.org/"
-   }
+   },
+   "image": "events/feed_cryptobaltics_org_cypher-xmas-vilnius-2026-12-06.webp"
   },
   {
    "id": "feed:cryptobaltics.org:planned-walk",
@@ -1188,38 +1191,6 @@
     "url": "https://cypherbaltics.org/events/"
    },
    "image": "events/feed_cypherbaltics_org_bsides-vilnius-2027.webp"
-  },
-  {
-   "id": "feed:cypherbaltics.org:planned-meetup",
-   "source": "feed:cypherbaltics.org",
-   "sourceName": "Cypher Baltics",
-   "type": "meetup",
-   "status": "planned",
-   "title": "Next Bitcoin meetup",
-   "titles": {
-    "en": "Next Bitcoin meetup",
-    "lt": "Kitas „Bitcoin“ susitikimas"
-   },
-   "start": null,
-   "end": null,
-   "dateOnly": false,
-   "timeZone": "Europe/Vilnius",
-   "city": null,
-   "country": "LT",
-   "lat": null,
-   "lon": null,
-   "precision": null,
-   "venue": null,
-   "url": "https://lithuaniabtc.com/en/",
-   "listing": "https://cypherbaltics.org/events/",
-   "organiser": {
-    "name": "Lithuania BTC",
-    "url": null
-   },
-   "attribution": {
-    "name": "Cypher Baltics",
-    "url": "https://cypherbaltics.org/events/"
-   }
   },
   {
    "id": "feed:cypherbaltics.org:bsides-vilnius-2026",

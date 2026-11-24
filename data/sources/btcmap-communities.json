@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-07T11:58:25.037Z",
+ "fetchedAt": "2026-11-24T00:02:11.890Z",
  "source": "https://api.btcmap.org/v3/areas?updated_since=2000-01-01T00:00:00Z&limit=100000",
  "license": "ODbL-1.0 (BTC Map)",
  "communities": [
@@ -2775,6 +2775,20 @@
    },
    "btcmap": "https://btcmap.org/community/bitcoin-loxion",
    "image": "communities/bitcoin-loxion.webp"
+  },
+  {
+   "id": "bitcoin-makueni",
+   "name": "Bitcoin Makueni",
+   "lon": 37.78836,
+   "lat": -2.15785,
+   "country": "KE",
+   "continent": "africa",
+   "links": {
+    "twitter": "https://x.com/BitcoinMakueni",
+    "geyser": "https://geyser.fund/project/bitcoinmakueni"
+   },
+   "btcmap": "https://btcmap.org/community/bitcoin-makueni",
+   "image": "communities/bitcoin-makueni.webp"
   },
   {
    "id": "bitcoin-mallorca",
@@ -6957,9 +6971,9 @@
   {
    "id": "happyland",
    "name": "Happyland",
-   "lon": 120.91353,
-   "lat": 14.597,
-   "country": null,
+   "lon": 121.00634,
+   "lat": 14.58836,
+   "country": "PH",
    "continent": "asia",
    "links": {
     "website": "https://21.gifts/"
@@ -6998,6 +7012,19 @@
    },
    "btcmap": "https://btcmap.org/community/hayek-club-magdeburg",
    "image": "communities/hayek-club-magdeburg.webp"
+  },
+  {
+   "id": "herefordbitcoin",
+   "name": "Hereford Bitcoin",
+   "lon": -2.72217,
+   "lat": 52.057,
+   "country": "GB",
+   "continent": "europe",
+   "links": {
+    "website": "https://herefordbitcoin.com/"
+   },
+   "btcmap": "https://btcmap.org/community/herefordbitcoin",
+   "image": "communities/herefordbitcoin.webp"
   },
   {
    "id": "hoosier-bitcoin",

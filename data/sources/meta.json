@@ -1,29 +1,29 @@
 {
  "merchants": {
   "ok": true,
-  "at": "2026-11-07T11:58:23.272Z",
-  "result": 29764
+  "at": "2026-11-24T00:02:09.952Z",
+  "result": 29869
  },
  "areas": {
   "ok": true,
-  "at": "2026-11-07T11:58:25.080Z",
+  "at": "2026-11-24T00:02:11.925Z",
   "result": {
    "countries": 229,
-   "communities": 693
+   "communities": 695
   }
  },
  "meetup": {
   "ok": true,
-  "at": "2026-11-07T11:58:39.084Z",
+  "at": "2026-11-24T00:02:30.066Z",
   "result": {
    "groups": 97,
-   "events": 200,
-   "failures": 32
+   "events": 180,
+   "failures": 33
   }
  },
  "planb": {
   "ok": true,
-  "at": "2026-11-07T11:59:03.838Z",
+  "at": "2026-11-24T00:03:31.838Z",
   "result": {
    "events": 288,
    "skipped": 8,
@@ -32,27 +32,27 @@
  },
  "feeds": {
   "ok": true,
-  "at": "2026-11-07T11:59:05.076Z",
+  "at": "2026-11-24T00:03:34.957Z",
   "result": {
-   "events": 38,
+   "events": 37,
    "failures": 0
   }
  },
  "luma": {
   "ok": true,
-  "at": "2026-11-07T11:58:45.574Z",
+  "at": "2026-11-24T00:02:36.522Z",
   "result": {
    "calendars": 4,
-   "events": 13,
-   "failures": 0
+   "events": 7,
+   "failures": 1
   }
  },
  "nostr": {
   "ok": true,
-  "at": "2026-11-07T11:58:59.212Z",
+  "at": "2026-11-24T00:03:26.241Z",
   "result": {
-   "found": 153,
-   "events": 124
+   "found": 520,
+   "events": 409
   }
  }
 }

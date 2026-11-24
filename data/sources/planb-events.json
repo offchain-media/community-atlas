@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-07T11:59:03.834Z",
+ "fetchedAt": "2026-11-24T00:03:31.835Z",
  "source": "https://github.com/PlanB-Network/bitcoin-educational-content/tree/a400db3d8ff3481663fd622ff814b63ae36f8d58/events",
  "license": "CC BY-SA 4.0 (Plan ₿ Network)",
  "skipped": [
@@ -246,7 +246,7 @@
    "online": false,
    "venue": null,
    "url": "https://sv25.adoptingbitcoin.org/",
-   "image": "events/planb-adopting-bitcoin-2025.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/9aa3a9bd-2a53-4e49-82c8-5d80e89a57e7",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -678,7 +678,7 @@
    "online": false,
    "venue": "Novotel Annecy Centre, 1 Place Marie Curie, 1 Av. Berthollet, 74000",
    "url": "https://b-only.org/",
-   "image": "events/planb-b-only-2025-annecy.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/9e019639-7d23-4f78-8520-ff87bbaf36d7",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -1569,7 +1569,7 @@
    "online": false,
    "venue": "201 W Main St, Durham, NC 27701,",
    "url": "https://btcpp.dev/durham",
-   "image": "events/planb-bitcoin__-goes-local.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/9c06b2af-2018-41a0-a242-567366e5a53e",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -2568,7 +2568,7 @@
    "online": false,
    "venue": null,
    "url": "https://x.com/bitcoinofficesv",
-   "image": "events/planb-bitcoin-historico.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/21ba1614-e2cf-40dd-aedf-d0b93ddea74d",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -3783,7 +3783,7 @@
    "online": false,
    "venue": "Pendulum Hotel, Manchester Weston Building, Sackville Street",
    "url": "https://bitfest.uk/",
-   "image": "events/planb-bitfest-2025-manchester.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/696a8cb9-9c0d-43bc-b841-c1957127ac70",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -5862,7 +5862,7 @@
    "online": false,
    "venue": null,
    "url": "https://miningdisrupt.com/",
-   "image": "events/planb-mining-disrupt-texas-2025.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/6d9e6e37-525e-41d4-952f-c06683c6e721",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -6105,7 +6105,7 @@
    "online": false,
    "venue": "Tokyo, Shinjuku City, Kabukicho, 2 Chome−19−15 6階",
    "url": "https://nostrasia.com/",
-   "image": "events/planb-nostrasia-2025.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/89238b9f-00dc-47e1-aa86-49b531101134",
    "attribution": {
     "name": "Plan ₿ Network",
@@ -6915,7 +6915,7 @@
    "online": false,
    "venue": null,
    "url": "https://www.satsconf.com.br/2025",
-   "image": "events/planb-satsconf-2025.webp",
+   "image": null,
    "listing": "https://planb.academy/en/events/fe150e16-2299-4d16-ac1b-522e6e3d839b",
    "attribution": {
     "name": "Plan ₿ Network",
